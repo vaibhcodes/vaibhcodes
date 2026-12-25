@@ -47,64 +47,65 @@ class Vaibhav:
 
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🚦 UrbanFlow AI
-Building an intelligent **urban traffic analytics and decision-support platform** using computer vision, tracking, analytics and machine learning.
+### 🧠 Generative AI & GraphRAG
+
+Building [**ResumeIQ**](https://github.com/vaibhcodes/resume-iq), an AI-powered resume intelligence platform exploring **evidence-grounded retrieval, knowledge graphs, LLM evaluation and explainable scoring**.
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🤖 AI & ML
-Exploring practical applications of **machine learning, computer vision and intelligent systems** through hands-on projects.
+### 🔬 Deep Learning & Research
+
+Investigating **self-supervised learning, contrastive learning and representation learning** through [**retinal disease classification**](https://github.com/vaibhcodes/Self-Supervised-Retinal-Disease-Detection) using PyTorch, SimCLR and ResNet-18.
 
 </td>
 </tr>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🧠 DSA
-Strengthening problem-solving skills through regular **Data Structures & Algorithms practice in Python**.
+### 🚦 Computer Vision & Intelligent Systems
+
+Developing **UrbanFlow AI**, an urban traffic intelligence platform integrating computer vision, object tracking, predictive analytics and data-driven decision support.
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 📊 Data Science
-Working with **data analysis, visualization, preprocessing and predictive modelling**.
+### ⚙️ ML Engineering & Problem Solving
+
+Strengthening **data structures, algorithms, SQL and software engineering fundamentals** while exploring reproducible ML pipelines, model evaluation and deployment.
 
 </td>
 </tr>
 </table>
 
 ---
-## 💻 Tech Stack
+## 🔍 Research & Engineering Interests
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,java,python,pycharm,mysql,git,github,vscode&perline=5"/>
+  <img src="https://img.shields.io/badge/Generative_AI-0F172A?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/GraphRAG-2563EB?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Knowledge_Graphs-7C3AED?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Information_Retrieval-0F766E?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/LLM_Evaluation-9333EA?style=for-the-badge" />
 </p>
+
 <p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" height="42" alt="NumPy" />
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" height="42" alt="Pandas" />
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" height="42" alt="Jupyter" />
+  <img src="https://img.shields.io/badge/Deep_Learning-DC2626?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Computer_Vision-0284C7?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Self_Supervised_Learning-059669?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/MLOps-475569?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Explainable_AI-D97706?style=for-the-badge" />
 </p>
 
 ---
 
+## 💻 Tech Stack
 
-## 📊 GitHub Stats
-
-<table>
-  <tr>
-    <td>
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=vaibhcodes&theme=tokyonight" height="180" />
-    </td>
-    <td>
-      <img src="https://streak-stats.demolab.com/?user=vaibhcodes&theme=highcontrast&hide_border=false" height="180" />
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,cpp,c,java,pytorch,sklearn,opencv,fastapi,mysql,sqlite,git,github,vscode,pycharm&theme=dark&perline=7" alt="Tech Stack" />
+</p>
 
 
 ---
@@ -123,36 +124,32 @@ Working with **data analysis, visualization, preprocessing and predictive modell
 ---
 
 
-# 🎯 Current Goals
+## 🎯 Current Goals
 
-* 📚 Master Data Science, Machine Learning & Statistics
-* 💻 Solve 300+ DSA Problems in Python
-* 🚀 Build Industry-Level Data Science Projects
-* 🧠 Strengthen Python, SQL & Machine Learning Skills
-* 💼 Secure a Data Science / Machine Learning Internship
-* 🌍 Contribute to Open Source & Hackathons
-* ⭐ Maintain Consistent GitHub Contributions
+- 🧠 Deepen my understanding of **Machine Learning, Deep Learning, Statistics & Mathematical Foundations**
+- 🤖 Build evidence-grounded AI systems using **LLMs, RAG, GraphRAG & Knowledge Graphs**
+- 🔬 Explore **Self-Supervised Learning, Computer Vision & Applied AI Research**
+- ⚙️ Develop reproducible ML pipelines with **Experiment Tracking, Model Evaluation & MLOps**
+- 💻 Solve **300+ Data Structures & Algorithms problems** in Python
+- 🧩 Strengthen **SQL, System Design & Backend Engineering** fundamentals
+- 🌍 Contribute to meaningful **Open-Source AI/ML projects** and participate in hackathons
+- 💼 Secure a **Machine Learning / AI Engineering Internship** to work on real-world problems
 
 ---
 
-
-
-
-## 📈 Contribution Activity
+## 📈 GitHub Contribution Activity
 
 <p align="center">
   <img
-    src="https://github-readme-activity-graph-nu-dun.vercel.app/graph?username=vaibhcodes&theme=dracula&area=true"
-    alt="GitHub Contribution Activity Graph"
+    src="https://github-readme-activity-graph.vercel.app/graph?username=vaibhcodes&theme=github-compact&bg_color=00000000&color=58A6FF&line=58A6FF&point=FFFFFF&area=true&area_color=1F6FEB&hide_border=true&hide_title=true&radius=10"
+    alt="Vaibhav's GitHub Contribution Activity"
     width="100%"
   />
 </p>
 
+<br>
 
-
----
-
-<h2 align="center">⌘ Commit Activity</h2>
+<h3 align="center">🐍 Contribution Snake</h3>
 
 <p align="center">
   <picture>
@@ -166,9 +163,10 @@ Working with **data analysis, visualization, preprocessing and predictive modell
     />
     <img
       src="https://raw.githubusercontent.com/vaibhcodes/vaibhcodes/output/github-snake-light.gif"
-      alt="Vaibhav's GitHub Contribution Snake Animation"
+      alt="Vaibhav's GitHub Contribution Snake"
       width="100%"
     />
   </picture>
 </p>
 
+---
